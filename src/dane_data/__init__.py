@@ -21,7 +21,7 @@ from .proyecciones import poblacion
 from .referencias import DEPARTAMENTOS, MESES, SMLV, buscar_variable, describir, diccionario
 from .stats import tabla, weighted_gini, weighted_mean, weighted_quantile
 
-__version__ = "0.6.0"
+__version__ = "0.6.1"
 
 __all__ = [
     "geih",
